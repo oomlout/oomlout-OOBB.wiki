@@ -25,17 +25,18 @@ Short URL: __http://oom.lt/CI-03-TW__
 | Name | Circle (Twist) (3x3) | 
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
-|}
-==Downloads==
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.svg (svg SOURCE)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.ai (ai)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.dxf (dxf)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.eps (eps)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.pdf (pdf)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_S.pdf (pdf A4)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_1500.png (png)] &nbsp;&nbsp;  
 
-Info File: [https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-03-TW.xml (xml)] &nbsp;&nbsp;
+==Downloads==
+[(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.cdr)  
+[(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.svg)  
+[(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.ai)  
+[(dxf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.dxf)  
+[(eps)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.eps)  
+[(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.pdf)  
+[(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_S.pdf)
+[(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_1500.png)  
+
+Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-03-TW.xml)
 
 
 

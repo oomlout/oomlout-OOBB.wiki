@@ -26,17 +26,18 @@ Short URL: __http://oom.lt/MP-BREB-05-03__
 | Number of Pieces | 1 | 
 | Width (mm) | 53 | 
 | Height (mm) | 98 | 
-|}
-==Downloads==
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.svg (svg SOURCE)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.ai (ai)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.dxf (dxf)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.eps (eps)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.pdf (pdf)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03_S.pdf (pdf A4)] &nbsp;&nbsp;  
-[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03_1500.png (png)] &nbsp;&nbsp;  
 
-Info File: [https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-BREB-05-03.xml (xml)] &nbsp;&nbsp;
+==Downloads==
+[(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.cdr)  
+[(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.svg)  
+[(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.ai)  
+[(dxf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.dxf)  
+[(eps)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.eps)  
+[(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03.pdf)  
+[(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03_S.pdf)
+[(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03_1500.png)  
+
+Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-BREB-05-03.xml)
 
 
 
