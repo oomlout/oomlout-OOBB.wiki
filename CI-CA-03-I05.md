@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/CI-CA-03-I05__
 Short URL: __http://oom.lt/CI-CA-03-I05__
 
 
-## Images
 
+## About
 
+Circle three units wide. When stacked together maintains a captive nut, to make attaching things easy. With a 12.7 mm (0.5") hole. For connecting to keyless chuck drills.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -26,6 +28,9 @@ Short URL: __http://oom.lt/CI-CA-03-I05__
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05.ai)  
@@ -34,6 +39,7 @@ Short URL: __http://oom.lt/CI-CA-03-I05__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-I05/OOBB-CI-CA-03-I05_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-CA-03-I05.xml)
 

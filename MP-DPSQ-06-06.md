@@ -13,9 +13,14 @@ Short URL: __http://oom.lt/MP-DPSQ-06-06__
 
 
 
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
+
+Downloads  
+-----------------
 
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06.svg)  
@@ -25,6 +30,7 @@ Short URL: __http://oom.lt/MP-DPSQ-06-06__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-MP-DPSQ-06-06.xml)
 

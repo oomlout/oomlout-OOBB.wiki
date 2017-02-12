@@ -11,12 +11,15 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-STMD-06-03-DQ420M
 Short URL: __http://oom.lt/MP-STMD-06-03-DQ420MA__
 
 
-## Images
+**MP-STMD-06-03-DQ420MA,oobbPart.oobbID,oobbID**## Images
 ![MP-STMD-06-03-DQ420MA](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_420.jpg)
 
+## About
 
+Mounting plate for stepper motor driver (DQ420MA), 6 units wide and 3 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -28,6 +31,9 @@ Short URL: __http://oom.lt/MP-STMD-06-03-DQ420MA__
 | Width (mm) | 53 | 
 | Height (mm) | 113 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA.ai)  
@@ -36,6 +42,7 @@ Short URL: __http://oom.lt/MP-STMD-06-03-DQ420MA__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-STMD-06-03-DQ420MA.xml)
 

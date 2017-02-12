@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/BP-606-CI-CA-03__
 Short URL: __http://oom.lt/BP-606-CI-CA-03__
 
 
-## Images
 
+## About
 
+Bearing plate for holding a 606 bearing inside a 3 unit circle.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -26,6 +28,9 @@ Short URL: __http://oom.lt/BP-606-CI-CA-03__
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03.ai)  
@@ -34,6 +39,7 @@ Short URL: __http://oom.lt/BP-606-CI-CA-03__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/%ID%%/OOBB-BP-606-CI-CA-03.xml)
 

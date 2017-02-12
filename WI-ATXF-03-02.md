@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/WI-ATXF-03-02__
 Short URL: __http://oom.lt/WI-ATXF-03-02__
 
 
-## Images
 
+## About
 
+Wire connector for female 4 wire ATX plug, 3 units wide and 2 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -26,6 +28,9 @@ Short URL: __http://oom.lt/WI-ATXF-03-02__
 | Width (mm) | 53 | 
 | Height (mm) | 33 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02.ai)  
@@ -34,6 +39,7 @@ Short URL: __http://oom.lt/WI-ATXF-03-02__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/%ID%%/OOBB-WI-ATXF-03-02.xml)
 

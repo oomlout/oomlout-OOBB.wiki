@@ -13,9 +13,14 @@ Short URL: __http://oom.lt/HL-SPBC-PCB-03-03__
 
 
 
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
+
+Downloads  
+-----------------
 
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-SPBC-PCB-03-03/OOBB-HL-SPBC-PCB-03-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-SPBC-PCB-03-03/OOBB-HL-SPBC-PCB-03-03.svg)  
@@ -25,6 +30,7 @@ Short URL: __http://oom.lt/HL-SPBC-PCB-03-03__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-SPBC-PCB-03-03/OOBB-HL-SPBC-PCB-03-03.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-SPBC-PCB-03-03/OOBB-HL-SPBC-PCB-03-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-SPBC-PCB-03-03/OOBB-HL-SPBC-PCB-03-03_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-HL-SPBC-PCB-03-03.xml)
 

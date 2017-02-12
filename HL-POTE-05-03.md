@@ -13,9 +13,14 @@ Short URL: __http://oom.lt/HL-POTE-05-03__
 
 
 
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
+
+Downloads  
+-----------------
 
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03.svg)  
@@ -25,6 +30,7 @@ Short URL: __http://oom.lt/HL-POTE-05-03__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-HL-POTE-05-03.xml)
 

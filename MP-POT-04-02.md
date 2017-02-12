@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-POT-04-02__
 Short URL: __http://oom.lt/MP-POT-04-02__
 
 
-## Images
 
+## About
 
+Mounting plate for potentiometer, 4 units wide and 2 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -27,6 +29,9 @@ Short URL: __http://oom.lt/MP-POT-04-02__
 | Width (mm) | 73 | 
 | Height (mm) | 33 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.ai)  
@@ -35,6 +40,7 @@ Short URL: __http://oom.lt/MP-POT-04-02__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-POT-04-02.xml)
 

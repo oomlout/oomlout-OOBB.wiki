@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/WI-STM-03-03__
 Short URL: __http://oom.lt/WI-STM-03-03__
 
 
-## Images
 
+## About
 
+Wire connector for a four wire device (stepper motor), 3 units wide and 3 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -26,6 +28,9 @@ Short URL: __http://oom.lt/WI-STM-03-03__
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03.ai)  
@@ -34,6 +39,7 @@ Short URL: __http://oom.lt/WI-STM-03-03__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/%ID%%/OOBB-WI-STM-03-03.xml)
 

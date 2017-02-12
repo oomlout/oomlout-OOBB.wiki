@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-DPGR-06-06__
 Short URL: __http://oom.lt/MP-DPGR-06-06__
 
 
-## Images
 
+## About
 
+Mounting plate for Dangerous Prototypes standard PCB board size (Square), 6 units wide and 6 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -27,6 +29,9 @@ Short URL: __http://oom.lt/MP-DPGR-06-06__
 | Width (mm) | 113 | 
 | Height (mm) | 113 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06.ai)  
@@ -35,6 +40,7 @@ Short URL: __http://oom.lt/MP-DPGR-06-06__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-DPGR-06-06.xml)
 

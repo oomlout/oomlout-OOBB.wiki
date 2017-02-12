@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-GOPR-04-03__
 Short URL: __http://oom.lt/MP-GOPR-04-03__
 
 
-## Images
 
+## About
 
+Mounting plate for GoPro camera in a sandwich fashion. 4 units wide and 3 units tall.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -27,6 +29,9 @@ Short URL: __http://oom.lt/MP-GOPR-04-03__
 | Width (mm) | 73 | 
 | Height (mm) | 53 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03.ai)  
@@ -35,6 +40,7 @@ Short URL: __http://oom.lt/MP-GOPR-04-03__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-GOPR-04-03.xml)
 

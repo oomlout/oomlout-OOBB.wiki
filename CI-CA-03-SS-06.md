@@ -11,11 +11,13 @@ WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/CI-CA-03-SS-06__
 Short URL: __http://oom.lt/CI-CA-03-SS-06__
 
 
-## Images
 
+## About
 
+Circle three units wide. When stacked together maintains a captive nut, to make attaching things easy. With attachment points for a servo horn. With a set screw to lock onto a 6 mm shaft.
 
-
+Specifications   
+--------------
 
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
@@ -26,6 +28,9 @@ Short URL: __http://oom.lt/CI-CA-03-SS-06__
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
 
+Downloads  
+-----------------
+
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06.ai)  
@@ -34,6 +39,7 @@ Short URL: __http://oom.lt/CI-CA-03-SS-06__
 [(pdf)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06.pdf)  
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06_1500.png)  
+
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-CA-03-SS-06.xml)
 
