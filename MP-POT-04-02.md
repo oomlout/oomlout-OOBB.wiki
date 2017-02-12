@@ -27,7 +27,6 @@ Short URL: __http://oom.lt/MP-POT-04-02__
 | Width (mm) | 73 | 
 | Height (mm) | 33 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02.ai)  
@@ -37,7 +36,7 @@ Short URL: __http://oom.lt/MP-POT-04-02__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-POT-04-02.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-POT-04-02.xml)
 
 
 

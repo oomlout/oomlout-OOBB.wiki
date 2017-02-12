@@ -17,7 +17,6 @@ Short URL: __http://oom.lt/HL-MIST-03-03__
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MIST-03-03/OOBB-HL-MIST-03-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MIST-03-03/OOBB-HL-MIST-03-03.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MIST-03-03/OOBB-HL-MIST-03-03.ai)  
@@ -27,7 +26,7 @@ Short URL: __http://oom.lt/HL-MIST-03-03__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MIST-03-03/OOBB-HL-MIST-03-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MIST-03-03/OOBB-HL-MIST-03-03_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-HL-MIST-03-03.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-HL-MIST-03-03.xml)
 
 
 

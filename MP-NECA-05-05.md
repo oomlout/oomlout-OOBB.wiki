@@ -27,7 +27,6 @@ Short URL: __http://oom.lt/MP-NECA-05-05__
 | Width (mm) | 93 | 
 | Height (mm) | 53 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-NECA-05-05/OOBB-MP-NECA-05-05.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-NECA-05-05/OOBB-MP-NECA-05-05.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-NECA-05-05/OOBB-MP-NECA-05-05.ai)  
@@ -37,7 +36,7 @@ Short URL: __http://oom.lt/MP-NECA-05-05__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-NECA-05-05/OOBB-MP-NECA-05-05_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-NECA-05-05/OOBB-MP-NECA-05-05_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-NECA-05-05.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-NECA-05-05.xml)
 
 
 

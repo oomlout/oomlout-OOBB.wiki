@@ -27,7 +27,6 @@ Short URL: __http://oom.lt/MP-XICA-04-04__
 | Width (mm) | 73 | 
 | Height (mm) | 73 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04.ai)  
@@ -37,7 +36,7 @@ Short URL: __http://oom.lt/MP-XICA-04-04__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-XICA-04-04.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-XICA-04-04.xml)
 
 
 

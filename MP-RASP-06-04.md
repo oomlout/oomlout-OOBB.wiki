@@ -27,7 +27,6 @@ Short URL: __http://oom.lt/MP-RASP-06-04__
 | Width (mm) | 113 | 
 | Height (mm) | 73 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04.ai)  
@@ -37,7 +36,7 @@ Short URL: __http://oom.lt/MP-RASP-06-04__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-RASP-06-04.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-RASP-06-04.xml)
 
 
 

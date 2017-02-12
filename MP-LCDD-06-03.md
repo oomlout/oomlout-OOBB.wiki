@@ -27,7 +27,6 @@ Short URL: __http://oom.lt/MP-LCDD-06-03__
 | Width (mm) | 113 | 
 | Height (mm) | 53 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03.ai)  
@@ -37,7 +36,7 @@ Short URL: __http://oom.lt/MP-LCDD-06-03__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-LCDD-06-03.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-LCDD-06-03.xml)
 
 
 

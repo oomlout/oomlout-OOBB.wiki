@@ -26,7 +26,6 @@ Short URL: __http://oom.lt/CI-03-TW__
 | Width (mm) | 53 | 
 | Height (mm) | 53 | 
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW.ai)  
@@ -36,7 +35,7 @@ Short URL: __http://oom.lt/CI-03-TW__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-03-TW/OOBB-CI-03-TW_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-03-TW.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/%ID%%/OOBB-CI-03-TW.xml)
 
 
 

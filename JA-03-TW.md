@@ -17,7 +17,6 @@ Short URL: __http://oom.lt/JA-03-TW__
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
 
-==Downloads==
 [(cdr SOURCE)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW.cdr)  
 [(svg)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW.svg)  
 [(ai)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW.ai)  
@@ -27,7 +26,7 @@ Short URL: __http://oom.lt/JA-03-TW__
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW_1500.png)  
 
-Info File: [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-JA-03-TW.xml)
+[Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//%ID%%/OOBB-JA-03-TW.xml)
 
 
 
