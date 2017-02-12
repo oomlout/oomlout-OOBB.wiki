@@ -40,6 +40,8 @@ Downloads
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02_1500.png)  
 
+Info File
+------------------
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/%ID%%/OOBB-WI-ATXF-03-02.xml)
 

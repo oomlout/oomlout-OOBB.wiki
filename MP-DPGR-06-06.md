@@ -41,6 +41,8 @@ Downloads
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06_1500.png)  
 
+Info File
+------------------
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-DPGR-06-06.xml)
 

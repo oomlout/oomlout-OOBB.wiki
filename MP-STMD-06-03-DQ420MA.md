@@ -43,6 +43,8 @@ Downloads
 [(pdf A4)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_S.pdf)
 [(png)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_1500.png)  
 
+Info File
+------------------
 
 [Info File (xml)](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-STMD-06-03-DQ420MA.xml)
 
