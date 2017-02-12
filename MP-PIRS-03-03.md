@@ -16,7 +16,30 @@ Short URL: __http://oom.lt/MP-PIRS-03-03__
 
 
 
-## Full Details
 
- http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP/MP-PIRS-03-03
+| &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
+| ------------------- | -------------------------- |
+| Type | Mounting Plate | 
+| Width | 3 | 
+| Height | 3 | 
+| Name | Mounting Plate (Motion Sensor (PIRS) 5x3) | 
+| Number of Pieces | 1 | 
+| Width (mm) | 53 | 
+| Height (mm) | 53 | 
+|}
+==Downloads==
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03.svg (svg SOURCE)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03.ai (ai)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03.dxf (dxf)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03.eps (eps)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03.pdf (pdf)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03_S.pdf (pdf A4)] &nbsp;&nbsp;  
+[https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-PIRS-03-03/OOBB-MP-PIRS-03-03_1500.png (png)] &nbsp;&nbsp;  
+
+Info File: [https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/%ID%%/OOBB-MP-PIRS-03-03.xml (xml)] &nbsp;&nbsp;
+
+
+
+
+
 
