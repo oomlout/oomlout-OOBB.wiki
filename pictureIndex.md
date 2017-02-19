@@ -38,7 +38,7 @@ BP - Bearing Plate
 ============================================= 
 
 | &nbsp; | ID | Name |
-| ------ | -- | ---- |
+| ------ | ------ | ---- |
 | https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/140.png  | [BP-6004-03-03](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6004-03-03)  | [Bearing Plate (OD 42 mm ID 20 mm Height 12 mm (6004) 3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6004-03-03)  |
 
 | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
