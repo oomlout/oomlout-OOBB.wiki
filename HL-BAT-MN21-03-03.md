@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-BAT-MN21-03-03__
 Short URL: __http://oom.lt/HL-BAT-MN21-03-03__
 
 
+![HL-BAT-MN21-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/HL/HL-BAT-MN21-03-03/OOBB-HL-BAT-MN21-03-03_420.png)
 
 ## About
 

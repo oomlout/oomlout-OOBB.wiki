@@ -10,6 +10,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-POTE-05-03__
 Short URL: __http://oom.lt/HL-POTE-05-03__
 
 
+![HL-POTE-05-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-POTE-05-03/OOBB-HL-POTE-05-03_420.png)
 
 
 

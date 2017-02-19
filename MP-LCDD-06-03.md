@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-LCDD-06-03__
 Short URL: __http://oom.lt/MP-LCDD-06-03__
 
 
+![MP-LCDD-06-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-LCDD-06-03/OOBB-MP-LCDD-06-03_420.png)
 
 ## About
 

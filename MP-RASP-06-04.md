@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-RASP-06-04__
 Short URL: __http://oom.lt/MP-RASP-06-04__
 
 
+![MP-RASP-06-04](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-RASP-06-04/OOBB-MP-RASP-06-04_420.png)
 
 ## About
 

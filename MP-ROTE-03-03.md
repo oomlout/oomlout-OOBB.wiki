@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-ROTE-03-03__
 Short URL: __http://oom.lt/MP-ROTE-03-03__
 
 
+![MP-ROTE-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-ROTE-03-03/OOBB-MP-ROTE-03-03_420.png)
 
 ## About
 

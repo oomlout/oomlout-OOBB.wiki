@@ -10,6 +10,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-DPSQ-06-06__
 Short URL: __http://oom.lt/MP-DPSQ-06-06__
 
 
+![MP-DPSQ-06-06](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//MP-DPSQ-06-06/OOBB-MP-DPSQ-06-06_420.png)
 
 
 

@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-ARDM-07-03__
 Short URL: __http://oom.lt/MP-ARDM-07-03__
 
 
+![MP-ARDM-07-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-ARDM-07-03/OOBB-MP-ARDM-07-03_420.png)
 
 ## About
 

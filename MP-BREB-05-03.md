@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-BREB-05-03__
 Short URL: __http://oom.lt/MP-BREB-05-03__
 
 
+![MP-BREB-05-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-BREB-05-03/OOBB-MP-BREB-05-03_420.png)
 
 ## About
 

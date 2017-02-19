@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-POT-04-02__
 Short URL: __http://oom.lt/MP-POT-04-02__
 
 
+![MP-POT-04-02](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-POT-04-02/OOBB-MP-POT-04-02_420.png)
 
 ## About
 

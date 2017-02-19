@@ -10,6 +10,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-MISW-03-03__
 Short URL: __http://oom.lt/HL-MISW-03-03__
 
 
+![HL-MISW-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HL-MISW-03-03/OOBB-HL-MISW-03-03_420.png)
 
 
 

@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-SONA-03-03__
 Short URL: __http://oom.lt/HL-SONA-03-03__
 
 
+![HL-SONA-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/HL/HL-SONA-03-03/OOBB-HL-SONA-03-03_420.png)
 
 ## About
 

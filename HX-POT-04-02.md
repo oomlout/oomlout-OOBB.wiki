@@ -10,6 +10,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HX-POT-04-02__
 Short URL: __http://oom.lt/HX-POT-04-02__
 
 
+![HX-POT-04-02](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//HX-POT-04-02/OOBB-HX-POT-04-02_420.png)
 
 
 

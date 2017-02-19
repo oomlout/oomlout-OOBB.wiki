@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-DPGR-06-06__
 Short URL: __http://oom.lt/MP-DPGR-06-06__
 
 
+![MP-DPGR-06-06](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-DPGR-06-06/OOBB-MP-DPGR-06-06_420.png)
 
 ## About
 

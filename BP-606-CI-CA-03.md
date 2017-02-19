@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/BP-606-CI-CA-03__
 Short URL: __http://oom.lt/BP-606-CI-CA-03__
 
 
+![BP-606-CI-CA-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/BP/BP-606-CI-CA-03/OOBB-BP-606-CI-CA-03_420.png)
 
 ## About
 

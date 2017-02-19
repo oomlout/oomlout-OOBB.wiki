@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-ARDU-05-03__
 Short URL: __http://oom.lt/MP-ARDU-05-03__
 
 
+![MP-ARDU-05-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-ARDU-05-03/OOBB-MP-ARDU-05-03_420.png)
 
 ## About
 

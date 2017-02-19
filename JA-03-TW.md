@@ -10,6 +10,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/JA-03-TW__
 Short URL: __http://oom.lt/JA-03-TW__
 
 
+![JA-03-TW](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part//JA-03-TW/OOBB-JA-03-TW_420.png)
 
 
 

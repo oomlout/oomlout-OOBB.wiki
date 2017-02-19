@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-GOPR-04-03__
 Short URL: __http://oom.lt/MP-GOPR-04-03__
 
 
+![MP-GOPR-04-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-GOPR-04-03/OOBB-MP-GOPR-04-03_420.png)
 
 ## About
 

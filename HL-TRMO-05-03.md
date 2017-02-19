@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-TRMO-05-03__
 Short URL: __http://oom.lt/HL-TRMO-05-03__
 
 
+![HL-TRMO-05-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/HL/HL-TRMO-05-03/OOBB-HL-TRMO-05-03_420.png)
 
 ## About
 

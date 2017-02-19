@@ -11,6 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-SS-06__
 Short URL: __http://oom.lt/CI-CA-03-SS-06__
 
 
+![CI-CA-03-SS-06](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06_420.png)
 
 ## About
 
