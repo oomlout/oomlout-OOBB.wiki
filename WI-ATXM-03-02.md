@@ -6,7 +6,7 @@ Name: __Wire Connector (ATX 4 Wire Male 3x2)__
 
 ID: __WI-ATXM-03-02__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/WI-ATXM-03-02__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-ATXM-03-02__
 
 Short URL: __http://oom.lt/WI-ATXM-03-02__
 

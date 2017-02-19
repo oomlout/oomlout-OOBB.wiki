@@ -5,7 +5,7 @@ Name: ____
 
 ID: ____
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/HX-POT-04-02__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HX-POT-04-02__
 
 Short URL: __http://oom.lt/HX-POT-04-02__
 

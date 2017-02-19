@@ -6,7 +6,7 @@ Name: __Wire Connector (Four Wire (stepper motor) 3x3)__
 
 ID: __WI-STM-03-03__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/WI-STM-03-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-STM-03-03__
 
 Short URL: __http://oom.lt/WI-STM-03-03__
 

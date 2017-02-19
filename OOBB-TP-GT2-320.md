@@ -5,7 +5,7 @@ Name: ____
 
 ID: ____
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/OOBB-TP-GT2-320__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-320__
 
 Short URL: __http://oom.lt/OOBB-TP-GT2-320__
 

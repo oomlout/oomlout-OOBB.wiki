@@ -5,7 +5,7 @@ Name: ____
 
 ID: ____
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/HL-POTE-05-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-POTE-05-03__
 
 Short URL: __http://oom.lt/HL-POTE-05-03__
 

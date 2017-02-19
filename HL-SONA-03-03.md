@@ -6,7 +6,7 @@ Name: __Holder (Sonar 3x3)__
 
 ID: __HL-SONA-03-03__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/HL-SONA-03-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-SONA-03-03__
 
 Short URL: __http://oom.lt/HL-SONA-03-03__
 

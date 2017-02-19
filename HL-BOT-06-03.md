@@ -6,7 +6,7 @@ Name: __Holder (Bottom 6x3)__
 
 ID: __HL-BOT-06-03__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/HL-BOT-06-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-BOT-06-03__
 
 Short URL: __http://oom.lt/HL-BOT-06-03__
 

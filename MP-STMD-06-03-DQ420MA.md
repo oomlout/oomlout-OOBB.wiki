@@ -6,7 +6,7 @@ Name: __Mounting Plate (Stepper Motor Driver (DQ420MA) 6x3)__
 
 ID: __MP-STMD-06-03-DQ420MA__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-STMD-06-03-DQ420MA__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-STMD-06-03-DQ420MA__
 
 Short URL: __http://oom.lt/MP-STMD-06-03-DQ420MA__
 

@@ -6,7 +6,7 @@ Name: __Circle 12.7mm Hole (3x3)__
 
 ID: __CI-CA-03-I05__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/CI-CA-03-I05__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-I05__
 
 Short URL: __http://oom.lt/CI-CA-03-I05__
 

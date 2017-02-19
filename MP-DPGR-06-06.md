@@ -6,7 +6,7 @@ Name: __Mounting Plate (Dangerous Prototypes Square 6x6)__
 
 ID: __MP-DPGR-06-06__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-DPGR-06-06__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-DPGR-06-06__
 
 Short URL: __http://oom.lt/MP-DPGR-06-06__
 

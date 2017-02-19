@@ -6,7 +6,7 @@ Name: __Mounting Plate (Arduino Mega 7x3)__
 
 ID: __MP-ARDM-07-03__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/MP-ARDM-07-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-ARDM-07-03__
 
 Short URL: __http://oom.lt/MP-ARDM-07-03__
 

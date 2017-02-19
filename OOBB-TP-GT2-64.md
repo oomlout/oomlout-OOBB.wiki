@@ -6,7 +6,7 @@ Name: __Timing Pulley GT2 (64)__
 
 ID: __OOBB-TP-GT2-64__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/OOBB-TP-GT2-64__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-64__
 
 Short URL: __http://oom.lt/OOBB-TP-GT2-64__
 

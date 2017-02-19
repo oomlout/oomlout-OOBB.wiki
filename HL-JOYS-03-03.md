@@ -6,7 +6,7 @@ Name: __Holder (Joystick (Playstation style) 3x3)__
 
 ID: __HL-JOYS-03-03__
 
-WebPage: __http://learn.oomlout.co.uk/OO/Projects/oobb/part/HL-JOYS-03-03__
+WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-JOYS-03-03__
 
 Short URL: __http://oom.lt/HL-JOYS-03-03__
 
