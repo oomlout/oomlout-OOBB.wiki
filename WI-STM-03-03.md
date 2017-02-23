@@ -11,7 +11,10 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-STM-03-03__
 Short URL: __http://oom.lt/WI-STM-03-03__
 
 
+<<<<<<< HEAD
 ![WI-STM-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-STM-03-03/OOBB-WI-STM-03-03_420.png)
+=======
+>>>>>>> origin/master
 
 ## About
 

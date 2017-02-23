@@ -11,7 +11,10 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-ATXF-03-02__
 Short URL: __http://oom.lt/WI-ATXF-03-02__
 
 
+<<<<<<< HEAD
 ![WI-ATXF-03-02](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXF-03-02/OOBB-WI-ATXF-03-02_420.png)
+=======
+>>>>>>> origin/master
 
 ## About
 

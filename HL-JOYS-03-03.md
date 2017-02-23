@@ -11,7 +11,10 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-JOYS-03-03__
 Short URL: __http://oom.lt/HL-JOYS-03-03__
 
 
+<<<<<<< HEAD
 ![HL-JOYS-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/HL/HL-JOYS-03-03/OOBB-HL-JOYS-03-03_420.png)
+=======
+>>>>>>> origin/master
 
 ## About
 

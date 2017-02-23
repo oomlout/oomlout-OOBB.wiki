@@ -11,7 +11,10 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/MP-XICA-04-04__
 Short URL: __http://oom.lt/MP-XICA-04-04__
 
 
+<<<<<<< HEAD
 ![MP-XICA-04-04](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04_420.png)
+=======
+>>>>>>> origin/master
 
 ## About
 
