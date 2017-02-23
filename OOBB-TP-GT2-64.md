@@ -2,7 +2,7 @@
 
 ## Summary
  
-Name: __Timing Pulley GT2 (64)__
+Name: __Timing Pulley GT2 (64 Teeth)__
 
 ID: __OOBB-TP-GT2-64__
 
@@ -14,7 +14,7 @@ Short URL: __http://oom.lt/OOBB-TP-GT2-64__
 
 ## About
 
-Timimng pulley with 64 teeth.
+Timing pulley with teeth.
 
 Specifications   
 --------------
@@ -22,9 +22,7 @@ Specifications
 | &nbsp;&nbsp;&nbsp;  |  &nbsp;&nbsp;&nbsp;&nbsp;  |
 | ------------------- | -------------------------- |
 | Type | Timing Pulley | 
-| Width | 1 | 
-| Height | 1 | 
-| Name | Timing Pulley GT2 (64) | 
+| Name | Timing Pulley GT2 (64 Teeth) | 
 
 Downloads  
 -----------------
