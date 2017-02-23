@@ -11,10 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-ATXM-03-02__
 Short URL: __http://oom.lt/WI-ATXM-03-02__
 
 
-<<<<<<< HEAD
 ![WI-ATXM-03-02](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-ATXM-03-02/OOBB-WI-ATXM-03-02_420.png)
-=======
->>>>>>> origin/master
 
 ## About
 

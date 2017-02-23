@@ -11,10 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-MOT-03-03__
 Short URL: __http://oom.lt/WI-MOT-03-03__
 
 
-<<<<<<< HEAD
 ![WI-MOT-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-MOT-03-03/OOBB-WI-MOT-03-03_420.png)
-=======
->>>>>>> origin/master
 
 ## About
 

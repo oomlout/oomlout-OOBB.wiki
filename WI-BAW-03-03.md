@@ -11,10 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/WI-BAW-03-03__
 Short URL: __http://oom.lt/WI-BAW-03-03__
 
 
-<<<<<<< HEAD
 ![WI-BAW-03-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/WI/WI-BAW-03-03/OOBB-WI-BAW-03-03_420.png)
-=======
->>>>>>> origin/master
 
 ## About
 

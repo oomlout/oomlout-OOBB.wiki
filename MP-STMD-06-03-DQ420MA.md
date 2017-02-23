@@ -13,10 +13,7 @@ Short URL: __http://oom.lt/MP-STMD-06-03-DQ420MA__
 
 **MP-STMD-06-03-DQ420MA,oobbPart.oobbID,oobbID**## Images
 ![MP-STMD-06-03-DQ420MA](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_420.jpg)
-<<<<<<< HEAD
 ![MP-STMD-06-03-DQ420MA](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/MP/MP-STMD-06-03-DQ420MA/OOBB-MP-STMD-06-03-DQ420MA_420.png)
-=======
->>>>>>> origin/master
 
 ## About
 

@@ -11,10 +11,7 @@ WebPage: __https://github.com/oomlout/oomlout-OOBB/wiki/HL-BOT-06-03__
 Short URL: __http://oom.lt/HL-BOT-06-03__
 
 
-<<<<<<< HEAD
 ![HL-BOT-06-03](https://raw.githubusercontent.com/oomlout/oomlout-OOBB/master/part/HL/HL-BOT-06-03/OOBB-HL-BOT-06-03_420.png)
-=======
->>>>>>> origin/master
 
 ## About
 
