@@ -38,7 +38,6 @@ Types
 Below is an index of all currently available parts.
 
 BP - Bearing Plate  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -56,7 +55,6 @@ BP - Bearing Plate
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/BP/BP-6810-07-05/OOBB-BP-6810-07-05_140.png)  | [BP-6810-07-05](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6810-07-05)  | [Bearing Plate ((6810) 7x5)](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6810-07-05)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/BP/BP-6811-05-05/OOBB-BP-6811-05-05_140.png)  | [BP-6811-05-05](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6811-05-05)  | [Bearing Plate ((6811) 5x5)](https://github.com/oomlout/oomlout-OOBB/wiki/BP-6811-05-05)  |
 CI - Circle  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -85,7 +83,6 @@ CI - Circle
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/CI/CI-CA-03-SS-06/OOBB-CI-CA-03-SS-06_140.png)  | [CI-CA-03-SS-06](https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-SS-06)  | [Circle (Captive Nut Set Screw 6 mm) (3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-SS-06)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/CI/CI-CA-03-SS-08/OOBB-CI-CA-03-SS-08_140.png)  | [CI-CA-03-SS-08](https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-SS-08)  | [Circle (Captive Nut Set Screw 8 mm) (3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/CI-CA-03-SS-08)  |
 GE - Gear  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -99,7 +96,6 @@ GE - Gear
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/GE/GE-08/OOBB-GE-08_140.png)  | [GE-08](https://github.com/oomlout/oomlout-OOBB/wiki/GE-08)  | [Gear (8x8)](https://github.com/oomlout/oomlout-OOBB/wiki/GE-08)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/GE/GE-10/OOBB-GE-10_140.png)  | [GE-10](https://github.com/oomlout/oomlout-OOBB/wiki/GE-10)  | [Gear (10x10)](https://github.com/oomlout/oomlout-OOBB/wiki/GE-10)  |
 HL - Holder  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -109,14 +105,12 @@ HL - Holder
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/HL/HL-SERV-03-03/OOBB-HL-SERV-03-03_140.png)  | [HL-SERV-03-03](https://github.com/oomlout/oomlout-OOBB/wiki/HL-SERV-03-03)  | [Holder (RC Servo 3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/HL-SERV-03-03)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/HL/HL-SM-04-03/OOBB-HL-SM-04-03_140.png)  | [HL-SM-04-03](https://github.com/oomlout/oomlout-OOBB/wiki/HL-SM-04-03)  | [Holder (Micro Servo 4x3)](https://github.com/oomlout/oomlout-OOBB/wiki/HL-SM-04-03)  |
 HO - Hoop  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/HO/HO-03/OOBB-HO-03_140.png)  | [HO-03](https://github.com/oomlout/oomlout-OOBB/wiki/HO-03)  | [Hoop (3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/HO-03)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/HO/HO-05/OOBB-HO-05_140.png)  | [HO-05](https://github.com/oomlout/oomlout-OOBB/wiki/HO-05)  | [Hoop (5x5)](https://github.com/oomlout/oomlout-OOBB/wiki/HO-05)  |
 JA - Jack  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -134,7 +128,6 @@ JA - Jack
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/JA/JA-08/OOBB-JA-08_140.png)  | [JA-08](https://github.com/oomlout/oomlout-OOBB/wiki/JA-08)  | [Jack (8x1)](https://github.com/oomlout/oomlout-OOBB/wiki/JA-08)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/JA/JA-10/OOBB-JA-10_140.png)  | [JA-10](https://github.com/oomlout/oomlout-OOBB/wiki/JA-10)  | [Jack (10x1)](https://github.com/oomlout/oomlout-OOBB/wiki/JA-10)  |
 MM - Motor Mount  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -147,7 +140,6 @@ MM - Motor Mount
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/MM/MM-SE-04-03/OOBB-MM-SE-04-03_140.png)  | [MM-SE-04-03](https://github.com/oomlout/oomlout-OOBB/wiki/MM-SE-04-03)  | [Motor Mount (Standard Servo 4x3)](https://github.com/oomlout/oomlout-OOBB/wiki/MM-SE-04-03)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/MM/MM-SE-04-03/OOBB-MM-SE-04-03_140.png)  | [MM-SE-04-03](https://github.com/oomlout/oomlout-OOBB/wiki/MM-SE-04-03)  | [Motor Mount (Micro Servo 4x3)](https://github.com/oomlout/oomlout-OOBB/wiki/MM-SE-04-03)  |
 MP - Mounting Plate  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -172,7 +164,6 @@ MP - Mounting Plate
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/MP/MP-XICA-04-04/OOBB-MP-XICA-04-04_140.png)  | [MP-XICA-04-04](https://github.com/oomlout/oomlout-OOBB/wiki/MP-XICA-04-04)  | [Mounting Plate (Xiaomi Camera 4x4)](https://github.com/oomlout/oomlout-OOBB/wiki/MP-XICA-04-04)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/MP/MP-XICA-05-05/OOBB-MP-XICA-05-05_140.png)  | [MP-XICA-05-05](https://github.com/oomlout/oomlout-OOBB/wiki/MP-XICA-05-05)  | [Mounting Plate (Xiaomi Camera 5x5)](https://github.com/oomlout/oomlout-OOBB/wiki/MP-XICA-05-05)  |
 PL - Plate  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -255,20 +246,17 @@ PL - Plate
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/PL/PL-30-25/OOBB-PL-30-25_140.png)  | [PL-30-25](https://github.com/oomlout/oomlout-OOBB/wiki/PL-30-25)  | [Plate (30x25)](https://github.com/oomlout/oomlout-OOBB/wiki/PL-30-25)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/PL/PL-30-30/OOBB-PL-30-30_140.png)  | [PL-30-30](https://github.com/oomlout/oomlout-OOBB/wiki/PL-30-30)  | [Plate (30x30)](https://github.com/oomlout/oomlout-OOBB/wiki/PL-30-30)  |
 SC - Shaft Coupler  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/SC/SC-05/OOBB-SC-05_140.png)  | [SC-05](https://github.com/oomlout/oomlout-OOBB/wiki/SC-05)  | [Shaft Coupler (5 mm 3x2))](https://github.com/oomlout/oomlout-OOBB/wiki/SC-05)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/SC/SC-08/OOBB-SC-08_140.png)  | [SC-08](https://github.com/oomlout/oomlout-OOBB/wiki/SC-08)  | [Shaft Coupler (8 mm 3x2))](https://github.com/oomlout/oomlout-OOBB/wiki/SC-08)  |
 SL - Slider Plate  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/SL/SL-05-02/OOBB-SL-05-02_140.png)  | [SL-05-02](https://github.com/oomlout/oomlout-OOBB/wiki/SL-05-02)  | [Slide Piece (5x2)](https://github.com/oomlout/oomlout-OOBB/wiki/SL-05-02)  |
 SP - Spacer  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -285,7 +273,6 @@ SP - Spacer
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/SP/SP-20-10/OOBB-SP-20-10_140.png)  | [SP-20-10](https://github.com/oomlout/oomlout-OOBB/wiki/SP-20-10)  | [Spacer (20x10)](https://github.com/oomlout/oomlout-OOBB/wiki/SP-20-10)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/SP/SP-28-20/OOBB-SP-28-20_140.png)  | [SP-28-20](https://github.com/oomlout/oomlout-OOBB/wiki/SP-28-20)  | [Spacer (28x20)](https://github.com/oomlout/oomlout-OOBB/wiki/SP-28-20)  |
 TP - Timing Pulley  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -329,7 +316,6 @@ TP - Timing Pulley
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/TP/OOBB-TP-GT2-80/OOBB-OOBB-TP-GT2-80_140.png)  | [OOBB-TP-GT2-80](https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-80)  | [Timing Pulley GT2 (80 Teeth)](https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-80)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/TP/OOBB-TP-GT2-96/OOBB-OOBB-TP-GT2-96_140.png)  | [OOBB-TP-GT2-96](https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-96)  | [Timing Pulley GT2 (96 Teeth)](https://github.com/oomlout/oomlout-OOBB/wiki/OOBB-TP-GT2-96)  |
 WA - Wall  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
@@ -337,7 +323,6 @@ WA - Wall
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/WA/WA-03-03/OOBB-WA-03-03_140.png)  | [WA-03-03](https://github.com/oomlout/oomlout-OOBB/wiki/WA-03-03)  | [Wall (3x3)](https://github.com/oomlout/oomlout-OOBB/wiki/WA-03-03)  |
 | ![Diagram](https://github.com/oomlout/oomlout-OOBB/blob/master/part/WA/WA-03-03/OOBB-WA-03-03_140.png)  | [WA-03-03](https://github.com/oomlout/oomlout-OOBB/wiki/WA-03-03)  | [Wall (5x3)](https://github.com/oomlout/oomlout-OOBB/wiki/WA-03-03)  |
 WI - Wire Connector  
-============================================= 
 
 | &nbsp; | ID | Name |
 | ------ | ------- | ---- |
